@@ -1,5 +1,7 @@
 # Artwork Registry
 
+This is my part of **Enigma**, a team project from the HackInnovate hackathon (April 2024): an online gallery where artists sell their work. I wrote the smart contract. My teammates built the rest of the [full project](https://github.com/SURAJ-K-GUPTA/enigma_hackinnovate_boltz), including the [frontend](https://github.com/Softtechy/enigma-frontend).
+
 This project implements a decentralized Artwork Registry smart contract on the Ethereum blockchain using Solidity. The contract allows users to register their artworks by providing essential details such as name, description, and image URL. Each artwork is assigned a unique identifier (UID) to ensure its uniqueness and integrity within the registry.
 
 ## Purpose
